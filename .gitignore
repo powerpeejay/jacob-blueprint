@@ -1,0 +1,24 @@
+# dependencies (Playwright, axe-core, sharp etc — install via README)
+node_modules/
+
+# secrets — Pexels API key, anything user-specific
+.env
+.env.local
+
+# audit / build artifacts (regenerable)
+lighthouse-*.json
+screenshots/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# scratch — test scaffolds, throwaway favicons during local generate-favicon.mjs runs
+favicon.svg
+favicon.ico
+apple-touch-icon.png

@@ -1,0 +1,16 @@
+{
+  "name": "masterwebsiteproject",
+  "version": "1.0.0",
+  "description": "Source of truth for all Jacob Digital client website builds. Individual client projects scaffold from here.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@axe-core/playwright": "4.11.2",
+    "playwright": "1.59.1"
+  }
+}
